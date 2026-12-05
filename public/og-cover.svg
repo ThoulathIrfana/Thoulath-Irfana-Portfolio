@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="background" x1="120" y1="48" x2="1080" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#11112A"/>
+      <stop offset="1" stop-color="#08091B"/>
+    </linearGradient>
+    <linearGradient id="name" x1="240" y1="290" x2="886" y2="290" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B69AFF"/>
+      <stop offset=".55" stop-color="#879BFF"/>
+      <stop offset="1" stop-color="#61A2FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(427 0 0 302 1016 80)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9565F5" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#9565F5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#B69AFF" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v630H0z"/>
+  <path fill="url(#grid)" d="M0 0h1200v630H0z"/>
+  <path fill="url(#glow)" d="M0 0h1200v630H0z"/>
+  <rect x="88" y="82" width="58" height="58" rx="17" fill="#9565F5" fill-opacity=".12" stroke="#B69AFF" stroke-opacity=".55"/>
+  <text x="117" y="119" fill="#E8DDFF" font-family="Inter,Segoe UI,sans-serif" font-size="21" font-weight="800" text-anchor="middle">TI</text>
+  <text x="88" y="223" fill="#B8B5CF" font-family="Inter,Segoe UI,sans-serif" font-size="19" font-weight="700" letter-spacing="4">INTERACTIVE DATA &amp; TECHNOLOGY STUDIO</text>
+  <text x="82" y="340" fill="#F7F5FF" font-family="Inter,Segoe UI,sans-serif" font-size="74" font-weight="800" letter-spacing="-3">Thoulath Irfana M</text>
+  <text x="88" y="397" fill="url(#name)" font-family="Inter,Segoe UI,sans-serif" font-size="29" font-weight="700">Data Analyst  ·  Data Science Enthusiast  ·  Software Developer</text>
+  <text x="88" y="471" fill="#B8B5CF" font-family="Inter,Segoe UI,sans-serif" font-size="23">Turning data into insights, ideas into solutions, and learning into impact.</text>
+  <rect x="88" y="528" width="1024" height="1" fill="#B69AFF" fill-opacity=".25"/>
+  <circle cx="1098" cy="528" r="5" fill="#61A2FF"/>
+</svg>

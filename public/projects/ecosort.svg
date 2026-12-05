@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" fill="none">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="960" y2="520" gradientUnits="userSpaceOnUse"><stop stop-color="#183c39"/><stop offset="1" stop-color="#10242c"/></linearGradient><linearGradient id="leaf" x1="240" y1="115" x2="457" y2="339" gradientUnits="userSpaceOnUse"><stop stop-color="#a7e58d"/><stop offset="1" stop-color="#55b88a"/></linearGradient></defs>
+  <rect width="960" height="520" rx="28" fill="url(#bg)"/><circle cx="760" cy="170" r="220" fill="#69d6a1" fill-opacity=".09"/>
+  <path d="M280 288c-90-138 73-239 205-192 5 148-95 234-205 192Z" fill="url(#leaf)"/><path d="M294 286c47-65 101-114 174-165" stroke="#e1ffdc" stroke-opacity=".7" stroke-width="8" stroke-linecap="round"/>
+  <path d="M276 326c-63-75-146-69-178-6 44 66 112 89 178 6Z" fill="#659bff" fill-opacity=".65"/><path d="M277 324 143 320" stroke="#c7ddff" stroke-width="6" stroke-linecap="round"/>
+  <rect x="516" y="69" width="372" height="382" rx="24" fill="#101c29" stroke="#a7e58d" stroke-opacity=".26" stroke-width="2"/>
+  <rect x="548" y="101" width="306" height="50" rx="14" fill="#1a302f"/><circle cx="573" cy="126" r="9" fill="#75d9a1"/><rect x="594" y="120" width="143" height="11" rx="5" fill="#dff8e8" fill-opacity=".8"/>
+  <text x="550" y="191" fill="#dff8e8" font-family="Arial,sans-serif" font-size="17" font-weight="700">WASTE CLASSIFICATION</text>
+  <rect x="548" y="211" width="306" height="69" rx="14" fill="#1a302f"/><rect x="567" y="232" width="178" height="13" rx="6" fill="#dff8e8" fill-opacity=".76"/><rect x="567" y="252" width="94" height="8" rx="4" fill="#8ca99c"/>
+  <g><rect x="548" y="302" width="92" height="112" rx="13" fill="#1b453d"/><rect x="655" y="302" width="92" height="112" rx="13" fill="#20354b"/><rect x="762" y="302" width="92" height="112" rx="13" fill="#493b59"/>
+  <path d="M579 345h30l-4 35h-22l-4-35Z" stroke="#9ce3ae" stroke-width="4"/><path d="m585 339 7-9 9 9" stroke="#9ce3ae" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M686 341h31m-26 0 3 39h19l4-39" stroke="#9cc4ff" stroke-width="4" stroke-linecap="round"/><path d="M693 333h17" stroke="#9cc4ff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M793 339h30v39h-30z" stroke="#d3a9ff" stroke-width="4"/><path d="M800 349h16m-16 10h16" stroke="#d3a9ff" stroke-width="3" stroke-linecap="round"/></g>
+</svg>

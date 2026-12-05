@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" fill="none">
+  <defs><linearGradient id="bg" x1="75" y1="20" x2="890" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#31205f"/><stop offset="1" stop-color="#10142d"/></linearGradient></defs>
+  <rect width="960" height="520" rx="28" fill="url(#bg)"/><circle cx="208" cy="145" r="170" fill="#a970ff" fill-opacity=".1"/>
+  <rect x="80" y="61" width="800" height="398" rx="22" fill="#101124" stroke="#a970ff" stroke-opacity=".32" stroke-width="2"/>
+  <rect x="105" y="86" width="750" height="55" rx="14" fill="#1c1a38"/><circle cx="132" cy="113" r="8" fill="#a970ff"/><rect x="153" y="106" width="104" height="13" rx="6" fill="#eee7ff" fill-opacity=".8"/><rect x="716" y="102" width="112" height="22" rx="11" fill="#925bff" fill-opacity=".55"/>
+  <rect x="105" y="161" width="480" height="263" rx="16" fill="#19172f"/><rect x="127" y="182" width="436" height="198" rx="12" fill="#252146"/>
+  <path d="M127 324c66-10 73-75 136-53 54 19 75-36 130-45 63-11 84 40 170 8v146H127V324Z" fill="#925bff" fill-opacity=".28"/><path d="M127 324c66-10 73-75 136-53 54 19 75-36 130-45 63-11 84 40 170 8" stroke="#bca1ff" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="345" cy="275" r="24" fill="#a970ff" fill-opacity=".9"/><path d="m337 263 18 12-18 12v-24Z" fill="#fff"/>
+  <rect x="607" y="161" width="248" height="263" rx="16" fill="#19172f"/><rect x="630" y="184" width="168" height="12" rx="6" fill="#eee7ff"/><rect x="630" y="210" width="201" height="8" rx="4" fill="#77718e"/>
+  <g fill="#77718e"><rect x="630" y="244" width="186" height="8" rx="4"/><rect x="630" y="262" width="161" height="8" rx="4"/><rect x="630" y="280" width="196" height="8" rx="4"/></g>
+  <rect x="630" y="317" width="181" height="79" rx="12" fill="#292248"/><circle cx="654" cy="343" r="10" fill="#659bff"/><rect x="675" y="337" width="111" height="9" rx="4" fill="#d4cbeb"/><rect x="675" y="355" width="92" height="8" rx="4" fill="#77718e"/>
+</svg>

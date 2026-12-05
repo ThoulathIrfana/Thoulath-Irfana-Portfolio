@@ -1,0 +1,18 @@
+.footer {
+  padding: 44px 24px;
+  text-align: center;
+  background: var(--bg-secondary, #060d18);
+  color: var(--text-primary, white);
+  border-top: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.footer h3 {
+  color: var(--lavender, #b69aff);
+  margin: 0 0 8px;
+  letter-spacing: 0.04em;
+}
+
+.footer p {
+  color: var(--text-secondary, #94a3b8);
+  margin: 0 0 14px;
+}
