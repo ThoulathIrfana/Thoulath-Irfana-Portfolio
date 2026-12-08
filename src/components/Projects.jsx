@@ -111,6 +111,29 @@ const projects = [
     image: "/projects/iris-classification.svg",
     imageAlt: "Illustration of an iris flower and classification feature chart",
   },
+  {
+    title: "RecycleX",
+    subtitle: "Smart Recycling & Waste Management Platform",
+    category: "Software Development",
+    description:
+      "A full-stack waste management platform built with React and Spring Boot. It manages role-based access for four user roles, recycling pickup scheduling, four waste categories, six-stage request tracking, processing batches, facility capacity validation, reward points, and environmental impact analytics.",
+    tech: [
+      "React",
+      "Redux Toolkit",
+      "Axios",
+      "Java",
+      "Spring Boot 3.x",
+      "Spring Data JPA",
+      "MySQL",
+      "Spring Security",
+      "JWT (HS256)",
+      "Swagger API",
+    ],
+    image: "/projects/recyclex.svg",
+    imageAlt: "Illustration of recycling pickup management and environmental analytics",
+    github: "https://github.com/ThoulathIrfana/RecycleX",
+    repoLabel: "View Code",
+  },
 ];
 
 const filters = ["All", "AI/ML", "Data Analytics", "Web Development", "Software Development"];
@@ -143,7 +166,7 @@ function ProjectCard({ project, index, onDetails, featured = false }) {
           </button>
           {project.github && (
             <a href={project.github} target="_blank" rel="noreferrer" className="project-repo-button">
-              <FaGithub aria-hidden="true" /> Repository
+              <FaGithub aria-hidden="true" /> {project.repoLabel || "Repository"}
             </a>
           )}
           {project.liveDemo && (
