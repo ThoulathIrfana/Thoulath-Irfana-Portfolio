@@ -74,7 +74,7 @@
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  grid-auto-rows: 1fr;
+  grid-auto-rows: auto;
   gap: 22px;
 }
 
@@ -95,9 +95,9 @@
 }
 
 .project-card:hover {
-  transform: translateY(-7px);
+  transform: translateY(-4px);
   border-color: rgba(169, 112, 255, 0.62);
-  box-shadow: 0 30px 64px rgba(3, 4, 20, 0.42), 0 0 36px rgba(146, 91, 255, 0.12);
+  box-shadow: 0 25px 56px rgba(3, 4, 20, 0.34), 0 0 28px rgba(146, 91, 255, 0.1);
 }
 
 .project-card-art {
@@ -124,7 +124,7 @@
 }
 
 .project-card:hover .project-card-image {
-  transform: scale(1.045);
+  transform: scale(1.025);
 }
 
 .project-card-art::after {
@@ -159,11 +159,11 @@
 }
 
 .project-card:hover .project-art-orbit-one {
-  transform: translate(-50%, -50%) rotate(18deg) scale(1.12);
+  transform: translate(-50%, -50%) rotate(8deg) scale(1.05);
 }
 
 .project-card:hover .project-art-orbit-two {
-  transform: translate(-50%, -50%) rotate(-12deg) scale(1.08);
+  transform: translate(-50%, -50%) rotate(-6deg) scale(1.03);
 }
 
 .project-art-index,
@@ -202,7 +202,7 @@
   display: flex;
   flex: 1;
   flex-direction: column;
-  padding: 23px;
+  padding: 21px;
 }
 
 .project-card h3 {
@@ -222,17 +222,62 @@
 }
 
 .project-description {
-  margin: 16px 0 0;
+  margin: 7px 0 0;
   color: #b8b2d0;
-  font-size: 0.92rem;
-  line-height: 1.7;
+  font-size: 0.88rem;
+  line-height: 1.62;
+}
+
+.project-card-section {
+  margin-top: 16px;
+}
+
+.project-card-section-label {
+  margin: 0;
+  color: #cbb8f4;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.project-highlights ul,
+.project-modal-highlights {
+  display: grid;
+  gap: 7px;
+  margin: 9px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-highlights li,
+.project-modal-highlights li {
+  display: grid;
+  grid-template-columns: 14px minmax(0, 1fr);
+  align-items: start;
+  gap: 8px;
+  color: #c9c3dd;
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
+.project-highlights li svg,
+.project-modal-highlights li svg {
+  margin-top: 3px;
+  color: #a98aff;
+  font-size: 0.72rem;
+}
+
+.project-stack {
+  margin-top: 17px;
 }
 
 .project-tech-list {
   display: flex;
   flex-wrap: wrap;
   gap: 7px;
-  margin-top: 17px;
+  margin-top: 9px;
 }
 
 .project-tech-tag {
@@ -389,6 +434,15 @@
   text-transform: uppercase;
 }
 
+.project-modal-highlights {
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.project-modal-highlights li {
+  font-size: 0.9rem;
+}
+
 .project-modal h2 {
   margin: 0;
   color: #f4f0ff;
@@ -459,7 +513,13 @@
   .project-details-button,
   .project-repo-button,
   .project-live-button,
+  .project-card-image,
   .project-art-orbit {
     transition: none;
+  }
+
+  .project-card:hover,
+  .project-card:hover .project-card-image {
+    transform: none;
   }
 }

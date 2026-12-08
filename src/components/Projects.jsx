@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { FaArrowRight, FaExternalLinkAlt, FaGithub } from "react-icons/fa";
+import { FaArrowRight, FaCheckCircle, FaExternalLinkAlt, FaGithub } from "react-icons/fa";
 import "../styles/Projects.css";
 
 const projects = [
@@ -9,7 +9,13 @@ const projects = [
     subtitle: "Cyber Threat Visualization Dashboard",
     category: "Data Analytics",
     description:
-      "A full-stack dashboard that turns threat datasets into interactive charts, geographical threat maps, and incident tracking.",
+      "CyberShield turns structured cybersecurity threat data into an interactive dashboard for reviewing incident patterns. It combines charts and geographic maps with an incident-tracking view, making complex datasets easier to explore. Python handles threat-data processing, while a React/Vite client and Node/Express API with MongoDB support the application. Role-based dashboard views are also part of the documented project.",
+    highlights: [
+      "Threat data monitoring dashboard",
+      "Interactive charts for trends and attack patterns",
+      "Geographic threat mapping",
+      "Incident tracking and role-based dashboard views",
+    ],
     tech: ["React", "Vite", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Python", "SQL"],
     image: "/projects/cybershield.svg",
     imageAlt: "Illustration of the CyberShield threat monitoring dashboard",
@@ -23,7 +29,13 @@ const projects = [
     subtitle: "Waste Segregation Assistant",
     category: "AI/ML",
     description:
-      "A local-first waste assistant that classifies everyday items and offers cautious disposal guidance, with uncertain or hazardous cases routed for special handling.",
+      "EcoSort AI helps people decide how to dispose of everyday items more responsibly. It sends a prompt to the locally running IBM Granite 4 model through Ollama, then validates the structured response before displaying a waste category, disposal advice, an explanation, and a sustainability tip. Its safety-first flow routes uncertain or hazardous items to special handling instead of guessing. The Streamlit app runs locally without requiring a cloud API key.",
+    highlights: [
+      "Local waste categorization with IBM Granite 4 and Ollama",
+      "Structured disposal advice, explanations, and sustainability tips",
+      "Uncertain or hazardous items routed for special handling",
+      "Local-first Streamlit interface",
+    ],
     tech: ["Python", "Streamlit", "Ollama", "IBM Granite 4", "Requests", "Pytest"],
     image: "/projects/ecosort.svg",
     imageAlt: "Illustration of EcoSort AI's waste classification interface",
@@ -34,8 +46,14 @@ const projects = [
     subtitle: "AI Lecture Assistance",
     category: "AI/ML",
     description:
-      "Turns lecture audio into transcripts, study notes, quizzes, and concept explanations, with support for several Indian languages.",
-    tech: ["React", "TypeScript", "Vite", "Supabase", "AI SDK"],
+      "SmartLecture AI Pro helps learners turn lecture recordings into reusable study materials. Users upload audio, choose a language, and follow transcription progress from the lecture dashboard. The study workflow includes transcripts, summaries, quizzes, flashcards, mind maps, and concept explanations. The documented interface supports English, Hindi, Tamil, Telugu, and Malayalam.",
+    highlights: [
+      "Audio upload and transcription status tracking",
+      "Study notes, summaries, quizzes, and flashcards",
+      "Mind maps and concept explanations",
+      "English, Hindi, Tamil, Telugu, and Malayalam support",
+    ],
+    tech: ["React", "TypeScript", "Vite", "TanStack Start", "Supabase", "AI SDK"],
     image: "/projects/smartlecture.svg",
     imageAlt: "Illustration of a lecture playback and AI notes interface",
     github: "https://github.com/ThoulathIrfana/AICTE-smartlecture-ai-pro",
@@ -46,7 +64,13 @@ const projects = [
     subtitle: "E-commerce Backend",
     category: "Software Development",
     description:
-      "A Java Spring Boot web project for an online-shopping backend, configured with JPA and H2/MySQL database dependencies.",
+      "The Online Shopping Backend models core commerce records in a Java Spring Boot service. Its API is organized around products, suppliers, purchase orders and line items, and customer returns. Controllers, services, repositories, and JPA models separate request handling from business and persistence responsibilities. H2 and MySQL database drivers are included for database configuration.",
+    highlights: [
+      "Product and supplier record endpoints",
+      "Purchase orders and order-item management",
+      "Customer return records",
+      "Layered Spring services and JPA repositories",
+    ],
     tech: ["Java 17", "Spring Boot", "Spring Data JPA", "H2", "MySQL"],
     image: "/projects/shopping-backend.svg",
     imageAlt: "Illustration of order processing and a shopping cart",
@@ -56,8 +80,15 @@ const projects = [
     title: "AutoNexa",
     subtitle: "Auto Spare Parts Inventory and Supplier Management",
     category: "Web Development",
-    description: "An inventory and supplier management system for auto spare parts.",
-    tech: ["JavaScript", "React"],
+    description:
+      "AutoNexa is a React interface for managing spare-parts inventory and supplier information. Users can browse parts, search and filter by category or supplier, inspect product details, and add items to a cart for ordering. Admin tools summarize stock, flag low-stock items, and update quantities, while separate views show supplier data and stock-movement logs. The project is implemented as a JavaScript client application with routed screens.",
+    highlights: [
+      "Part catalog with search and category or supplier filters",
+      "Product details, cart, and order workflow",
+      "Admin stock summaries and low-stock indicators",
+      "Supplier directory and stock-movement log",
+    ],
+    tech: ["JavaScript", "React", "React Router"],
     image: "/projects/autonexa.svg",
     imageAlt: "Illustration of an auto parts inventory management dashboard",
     github:
@@ -67,7 +98,13 @@ const projects = [
     title: "Road Accident Analysis",
     subtitle: "Data Dashboard",
     category: "Data Analytics",
-    description: "Road accident data analysis and visualization dashboard.",
+    description:
+      "Road Accident Analysis uses Power BI and Microsoft Excel to review and present road-accident data. The dashboard format makes the analysis easier to explore visually than a raw table alone. The available project information does not specify individual measures or filters, so this overview stays focused on its documented analysis-and-visualization scope.",
+    highlights: [
+      "Road-accident data analysis",
+      "Power BI dashboard visualization",
+      "Excel and Power BI workflow",
+    ],
     tech: ["Power BI", "Microsoft Excel"],
     image: "/projects/road-accident.svg",
     imageAlt: "Illustration of a road accident analytics dashboard",
@@ -76,7 +113,13 @@ const projects = [
     title: "Social Media Trend Analysis",
     subtitle: "NLP Analysis",
     category: "AI/ML",
-    description: "Social media trend analysis using natural language processing.",
+    description:
+      "Social Media Trend Analysis explores how natural-language processing can be applied to social-media content to identify trends. It frames the work as a Python and NLP analysis workflow, turning text into a basis for trend-focused review. The available project information does not identify a platform, dataset, or specific NLP model, so none is assumed here.",
+    highlights: [
+      "Natural-language processing of social-media text",
+      "Trend-focused analysis",
+      "Python-based workflow",
+    ],
     tech: ["Python", "NLP"],
     image: "/projects/social-trends.svg",
     imageAlt: "Illustration of social media trend analysis charts",
@@ -85,7 +128,13 @@ const projects = [
     title: "AgentCare",
     subtitle: "AI Wellness Recommender",
     category: "AI/ML",
-    description: "A project concept for an AI health companion focused on women's wellness.",
+    description:
+      "AgentCare is a concept for an AI health companion centered on women's wellness. It frames the product around wellness recommendations, giving the concept a focused and supportive use case. Public project materials describe the concept but do not document specific implemented clinical workflows, so this summary does not present it as a diagnostic or treatment tool.",
+    highlights: [
+      "AI health companion concept",
+      "Women-centered wellness focus",
+      "Wellness recommendations as the product direction",
+    ],
     tech: ["AI", "Women's Wellness"],
     image: "/projects/agentcare.svg",
     imageAlt: "Illustration of a wellness profile and recommendation dashboard",
@@ -96,7 +145,13 @@ const projects = [
     subtitle: "Meal Recommendation",
     category: "AI/ML",
     description:
-      "A multi-agent meal planner that uses dietary preferences, allergies, and calorie goals to create weekly plans and grocery lists, with iterative updates.",
+      "SmartMeal is a Python command-line meal planner built around a multi-agent workflow. An intake agent collects dietary preferences, allergies, and calorie targets; a planner agent creates a seven-day meal plan, and a grocery agent generates an ingredient list with basic cost estimates. A feedback loop lets users revise the plan, while a memory module saves preferences for future sessions. Gemini-powered reasoning supports the recommendation steps.",
+    highlights: [
+      "Dietary, allergy, and calorie-goal intake",
+      "Personalized seven-day meal plans",
+      "Ingredient-based grocery lists with basic cost estimates",
+      "Iterative revisions and saved preferences",
+    ],
     tech: ["Python", "Gemini-powered reasoning", "Multi-agent system", "CLI"],
     image: "/projects/smartmeal.svg",
     imageAlt: "Illustration of a meal recommendation and nutrition interface",
@@ -106,7 +161,13 @@ const projects = [
     title: "Iris Flower Classification",
     subtitle: "Machine Learning",
     category: "AI/ML",
-    description: "Classification of iris flower species using measured features.",
+    description:
+      "This machine-learning project classifies iris flower species from measured feature values. It demonstrates how numerical inputs can be used for species prediction with Python and Scikit-learn. The available project information does not name a specific algorithm or evaluation result, so the overview stays focused on the classification task.",
+    highlights: [
+      "Species classification from measured features",
+      "Scikit-learn machine-learning workflow",
+      "Python implementation",
+    ],
     tech: ["Python", "Machine Learning", "Scikit-learn"],
     image: "/projects/iris-classification.svg",
     imageAlt: "Illustration of an iris flower and classification feature chart",
@@ -116,7 +177,13 @@ const projects = [
     subtitle: "Smart Recycling & Waste Management Platform",
     category: "Software Development",
     description:
-      "A full-stack waste management platform built with React and Spring Boot. It manages role-based access for four user roles, recycling pickup scheduling, four waste categories, six-stage request tracking, processing batches, facility capacity validation, reward points, and environmental impact analytics.",
+      "RecycleX is a full-stack platform for coordinating recycling collection and processing. Users can schedule pickup requests and track them through six stages, with waste organized into four material categories. The platform also supports processing batches, facility-capacity validation, reward points, and environmental-impact analytics. A React and Redux Toolkit frontend connects to Spring Boot services secured with Spring Security and JWT, with Spring Data JPA and MySQL supporting persistence.",
+    highlights: [
+      "Role-based access and recycling pickup scheduling",
+      "Four waste categories and six-stage request tracking",
+      "Processing batches with facility-capacity validation",
+      "Reward points and environmental-impact analytics",
+    ],
     tech: [
       "React",
       "Redux Toolkit",
@@ -154,11 +221,28 @@ function ProjectCard({ project, index, onDetails, featured = false }) {
           <h3>{project.title}</h3>
           <p className="project-subtitle">{project.subtitle}</p>
         </div>
-        <p className="project-description">{project.description}</p>
-        <div className="project-tech-list" aria-label="Technologies used">
-          {project.tech.map((technology) => (
-            <span className="project-tech-tag" key={technology}>{technology}</span>
-          ))}
+        <div className="project-card-section">
+          <h4 className="project-card-section-label">Overview</h4>
+          <p className="project-description">{project.description}</p>
+        </div>
+        <div className="project-card-section project-highlights">
+          <h4 className="project-card-section-label">Highlights</h4>
+          <ul>
+            {project.highlights.map((highlight) => (
+              <li key={highlight}>
+                <FaCheckCircle aria-hidden="true" />
+                <span>{highlight}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="project-card-section project-stack">
+          <h4 className="project-card-section-label">Technology</h4>
+          <div className="project-tech-list" aria-label="Technologies used">
+            {project.tech.map((technology) => (
+              <span className="project-tech-tag" key={technology}>{technology}</span>
+            ))}
+          </div>
         </div>
         <div className="project-card-actions">
           <button type="button" className="project-details-button" onClick={(event) => onDetails(project, event.currentTarget)}>
@@ -231,7 +315,7 @@ function Projects() {
   const closeProjectDetails = () => setSelectedProject(null);
   const visibleProjects = projects.filter((project) =>
     (activeFilter === "All" || project.category === activeFilter) &&
-    `${project.title} ${project.subtitle} ${project.description} ${project.tech.join(" ")}`
+    `${project.title} ${project.subtitle} ${project.description} ${project.highlights.join(" ")} ${project.tech.join(" ")}`
       .toLowerCase()
       .includes(query.trim().toLowerCase())
   );
@@ -339,6 +423,15 @@ function Projects() {
             <p className="project-subtitle">{selectedProject.subtitle}</p>
             <h3 className="project-modal-label">Overview</h3>
             <p id="project-modal-description" className="project-description">{selectedProject.description}</p>
+            <h3 className="project-modal-label">Highlights</h3>
+            <ul className="project-modal-highlights">
+              {selectedProject.highlights.map((highlight) => (
+                <li key={highlight}>
+                  <FaCheckCircle aria-hidden="true" />
+                  <span>{highlight}</span>
+                </li>
+              ))}
+            </ul>
             <h3 className="project-modal-label">Technologies</h3>
             <div className="project-tech-list">
               {selectedProject.tech.map((technology) => (
